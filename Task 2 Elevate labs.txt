@@ -1,0 +1,68 @@
+From: John Smith <irs-support@secure-irs-tax.gov>
+To: jane.doe@example.com
+Subject: Immediate Action Required - Your Tax Account Will Be Frozen!
+Return-Path: <no-reply@taxupdates-services.com>
+Date: Wed, 22 Oct 2025 14:17:00 +0530
+MIME-Version: 1.0
+Content-Type: multipart/mixed; boundary="boundary123"
+
+--boundary123
+Content-Type: text/plain; charset="UTF-8"
+Content-Transfer-Encoding: 7bit
+
+Dear Jane Doe,
+
+Our system has detected suspicious activity on your federal tax account. Due to multiple failed login attempts, your account will be frozen unless verified by 24 hours. This is your final warning.
+
+Please confirm your identity immediately by clicking the below link:
+http://secure-irs-tax.gov.verify-id-account.com/login
+
+Or download the attached form IRS_Verify_Form.zip and follow the instructions.
+
+Failure to comply will lead to severe penalties including immediate account freezing and possible legal action.
+
+We DO NOT advise delaying; ignoring this notice will cause irreversible damage to your tax records and credit score.
+
+Sincerely,
+John Smith
+IRS Tax Support Team
+
+
+
+
+
+
+
+The answers
+
+1. irs-support@secure-irs-tax.gov
+
+2. In the above mentioned email address (irs-support@secure-irs-tax.gov) it looks official but domain is carefully mismatched.
+
+3. The discrepancies in the following header 
+
+From: John Smith irs-support@secure-irs-tax.gov
+To: jane.doe@example.com
+Return-Path: no-reply@taxupdates-services.com
+Date: Wed, 22 Oct 2025 14:17:00 +0530
+MIME-Version: 1.0
+Content-Type: multipart/mixed; boundary="boundary123"
+
+The from address (irs-support@secure-irs-tax.gov) appears official but the return path (no-reply@taxupdates-services.com) is completely different.
+The domain irs-tax.gov.in is mimicking a real domain
+
+4. http://secure-irs-tax.gov.verify-id-account.com/login This link appears to be a suspicious link
+
+5. The threatening language to cause a sense of fear and emergency is as follows:
+
+"Your account will be frozen unless verified by 24 hours."
+
+"This is your final warning."
+
+"Failure to comply will lead to severe penalties including immediate account freezing and possible legal action."
+
+"We DO NOT advise delaying; ignoring this notice will cause irreversible damage to your tax records and credit score."
+
+6. http://secure-irs-tax.gov.verify-id-account.com/login this URL is the mismatched URL.
+
+7. There seems to be no such errors
